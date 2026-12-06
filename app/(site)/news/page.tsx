@@ -16,7 +16,7 @@ const validExtensions = new Set([".jpg", ".jpeg", ".png", ".webp", ".avif", ".gi
 export const metadata: Metadata = pageMetadata(
   slug,
   "News, Media Coverage & Photo Gallery",
-  "Explore PROPACK Odisha event photo archives, press coverage and media updates from previous editions and the upcoming 2027 exhibition in Bhubaneswar."
+  "Explore PROPACK Odisha event photo archives, press coverage and media updates from previous editions and the upcoming 2027 exhibition in Baramunda Ground , Bhubaneswar."
 );
 
 type GalleryImage = {

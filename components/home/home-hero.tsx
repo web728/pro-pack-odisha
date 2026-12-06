@@ -1154,7 +1154,7 @@ export function HomeHero() {
 
                   <dd className="font-[family-name:var(--font-heading)] text-[19px] font-semibold leading-tight sm:text-[22px]">
 
-                    Bhubaneswar, Odisha
+                    Baramunda Ground , Bhubaneswar, Odisha
 
                   </dd>
 

@@ -21,7 +21,7 @@ const categoryListId = `${pageUrl}#visitor-categories`;
 export const metadata: Metadata = pageMetadata(
   slug,
   "Visitor Profile",
-  "Indicative and not restrictive visitor categories for PROPACK Odisha 2027 at Bhubaneswar."
+  "Indicative and not restrictive visitor categories for PROPACK Odisha 2027 at Baramunda Ground , Bhubaneswar."
 );
 
 // Original visitor categories preserved in the same order.

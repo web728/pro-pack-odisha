@@ -121,7 +121,7 @@ export default function GalleryClientContent({
               PROPACK Odisha <span className="text-[#EB622F]">Official Gallery</span>
             </h1>
             <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-[var(--muted-foreground,#4b5563)] sm:text-base">
-              Explore event photographs and video highlights from PROPACK Odisha exhibitions in Bhubaneswar.
+              Explore event photographs and video highlights from PROPACK Odisha exhibitions.
             </p>
           </header>
 

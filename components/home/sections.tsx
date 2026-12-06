@@ -436,7 +436,7 @@ export function EventSnapshot() {
 
               <strong className="font-semibold" style={{ color: NAVY }}>
 
-                Bhubaneswar
+              Baramunda Ground , Bhubaneswar
 
               </strong>
 
@@ -2066,7 +2066,7 @@ export function VenuePreview() {
 
           <div>
 
-            <Eyebrow>Meet in Bhubaneswar</Eyebrow>
+            <Eyebrow>Meet in</Eyebrow>
 
             <h2 id="home-venue"
 
@@ -2076,7 +2076,7 @@ export function VenuePreview() {
 
             >
 
-              Bhubaneswar, Odisha
+              Baramunda Ground , Bhubaneswar, Odisha
 
             </h2>
 

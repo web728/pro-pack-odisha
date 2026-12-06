@@ -27,14 +27,14 @@ const DEFAULT_OG_IMAGE = new URL(
 ).toString();
 
 const DEFAULT_OG_ALT =
-  "PROPACK Odisha International Expo 2027, 25–28 February 2027, Janata Maidan, Bhubaneswar, Odisha";
+  "PROPACK Odisha International Expo 2027, 25–28 February 2027, Baramunda Ground , Baramunda Ground , Bhubaneswar, Odisha";
 
 export const searchPages: Record<string, SearchPage> = {
   "": {
     title:
       "PROPACK Odisha 2027 | Packaging, Printing & Plastics Expo",
     description:
-      "Visit PROPACK Odisha International Expo 2027, featuring packaging, printing, plastics, processing and engineering. 25–28 February at Janata Maidan, Bhubaneswar.",
+      "Visit PROPACK Odisha International Expo 2027, featuring packaging, printing, plastics, processing and engineering. 25–28 February at Baramunda Ground , Bhubaneswar.",
     crumb: "Home",
     type: "WebPage",
   },
@@ -108,7 +108,7 @@ export const searchPages: Record<string, SearchPage> = {
     crumb: "Exhibitor Registration",
     type: "WebPage",
     description:
-      "Register your interest in exhibiting at PROPACK Odisha 2027, 25–28 February at Janata Maidan, Bhubaneswar. Submit your stall enquiry online.",
+      "Register your interest in exhibiting at PROPACK Odisha 2027, 25–28 February at Baramunda Ground , Bhubaneswar. Submit your stall enquiry online.",
   },
 
   "exhibitor-details": {
@@ -132,7 +132,7 @@ export const searchPages: Record<string, SearchPage> = {
     crumb: "Why Visit",
     type: "WebPage",
     description:
-      "Visit PROPACK Odisha 2027 in Bhubaneswar to discover packaging machinery, printing technology, plastics, processing equipment and industry suppliers.",
+      "Visit PROPACK Odisha 2027 in Baramunda Ground , Bhubaneswar to discover packaging machinery, printing technology, plastics, processing equipment and industry suppliers.",
   },
 
   "visitor-profile": {
@@ -148,7 +148,7 @@ export const searchPages: Record<string, SearchPage> = {
     crumb: "Visitor Registration",
     type: "WebPage",
     description:
-      "Register your interest in visiting PROPACK Odisha International Expo 2027, 25–28 February at Janata Maidan, Bhubaneswar, Odisha.",
+      "Register your interest in visiting PROPACK Odisha International Expo 2027, 25–28 February at Baramunda Ground , Baramunda Ground , Bhubaneswar, Odisha.",
   },
 
   venue: {
@@ -156,7 +156,7 @@ export const searchPages: Record<string, SearchPage> = {
     crumb: "Venue & Directions",
     type: "WebPage",
     description:
-      "Find venue information and travel directions for PROPACK Odisha 2027 at Janata Maidan, Bhubaneswar, Odisha, from 25–28 February 2027.",
+      "Find venue information and travel directions for PROPACK Odisha 2027 at Baramunda Ground , Baramunda Ground , Bhubaneswar, Odisha, from 25–28 February 2027.",
   },
 
   "she-builds": {
@@ -180,7 +180,7 @@ export const searchPages: Record<string, SearchPage> = {
     crumb: "News & Updates",
     type: "CollectionPage",
     description:
-      "Read PROPACK Odisha 2027 news, exhibition announcements, industry updates, exhibitor information and event highlights from Bhubaneswar.",
+      "Read PROPACK Odisha 2027 news, exhibition announcements, industry updates, exhibitor information and event highlights from Baramunda Ground , Bhubaneswar.",
   },
 
   "contact-us": {

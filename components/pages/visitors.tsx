@@ -212,14 +212,14 @@ export function VisitorsContent() {
               <Eyebrow>Your Destination</Eyebrow>
             </div>
             <h2 className="mt-3 font-[family-name:var(--font-heading)] text-3xl font-extrabold tracking-tight text-[#1F3864] sm:text-4xl">
-              Meet us in Bhubaneswar
+              Meet us in Baramunda Ground , Bhubaneswar
             </h2>
             <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
               <div className="flex items-start gap-3.5 rounded-2xl border border-[var(--border)] bg-white p-5 shadow-xs">
                 <MapPin size={22} className="mt-0.5 shrink-0 text-[#15A7AE]" />
                 <div>
                   <strong className="block text-sm font-bold text-[#1F3864]">
-                    Bhubaneswar, Odisha
+                    Baramunda Ground , Bhubaneswar, Odisha
                   </strong>
                   <span className="text-xs text-[var(--muted,#6b7280)]">
                     Exact exhibition venue to be announced
@@ -253,7 +253,7 @@ export function VisitorsContent() {
                   Plan your journey route
                 </h3>
                 <p className="mt-2 text-xs leading-relaxed text-[var(--muted-foreground,#4b5563)] sm:text-sm">
-                  The exhibition will take place in Bhubaneswar, Odisha.
+                  The exhibition will take place in Baramunda Ground , Bhubaneswar, Odisha.
                   The exact venue location will be announced once confirmed.
                 </p>
               </div>

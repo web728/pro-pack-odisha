@@ -80,7 +80,7 @@ export function AboutContent() {
                 </strong>{" "}
                 at{" "}
                 <strong className="font-semibold text-[#1F3864]">
-                  Bhubaneswar, Odisha
+                  Baramunda Ground , Bhubaneswar, Odisha
                 </strong>
                 , bringing together machinery manufacturers, technology providers,
                 material suppliers, processors, converters, buyers and decision-makers
@@ -170,7 +170,7 @@ export function AboutContent() {
               </div>
               <div>
                 <dt className="text-xs font-medium text-[var(--muted,#6b7280)]">Location</dt>
-                <dd className="mt-1 text-sm font-bold text-[#1F3864]">Bhubaneswar, Odisha</dd>
+                <dd className="mt-1 text-sm font-bold text-[#1F3864]">Baramunda Ground , Bhubaneswar, Odisha</dd>
               </div>
             </div>
           </dl>

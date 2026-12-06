@@ -22,7 +22,7 @@ import { RevealSection } from "@/components/shared/motion";
 export const metadata: Metadata = {
   title: "Venue & Location | Bhubaneswar | PROPACK Odisha 2027",
   description:
-    "Official venue location, route directions, transport connectivity, and facilities for PROPACK Odisha 2027 at Bhubaneswar.",
+    "Official venue location, route directions, transport connectivity, and facilities for PROPACK Odisha 2027 at Baramunda Ground, Bhubaneswar.",
 };
 
 const transitHighlights = [
@@ -74,7 +74,7 @@ const venueFacilities = [
 
 export default function VenuePage() {
   const googleMapsUrl =
-    "https://www.google.com/maps/search/?api=1&query=Janata+Maidan+Bhubaneswar+Odisha";
+    "https://www.google.com/maps/search/?api=1&query=Baramunda+Ground+Bhubaneswar+Odisha";
 
   return (
     <>
@@ -155,8 +155,8 @@ export default function VenuePage() {
                 {/* Google Maps Responsive Iframe */}
                 <div className="relative h-[380px] w-full sm:h-[460px]">
                   <iframe
-                    title="Janata Maidan Bhubaneswar Map Location"
-                    src="https://maps.google.com/maps?q=Janata%20Maidan,%20Bhubaneswar,%20Odisha&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                    title="Baramunda Ground Bhubaneswar Map Location"
+                    src="https://maps.google.com/maps?q=Baramunda%20Ground,%20Bhubaneswar,%20Odisha&t=&z=16&ie=UTF8&iwloc=&output=embed"
                     className="h-full w-full border-0"
                     loading="lazy"
                     allowFullScreen
@@ -170,9 +170,7 @@ export default function VenuePage() {
                     <strong className="font-semibold text-[#1F3864]">
                       Address:{" "}
                     </strong>
-                    Janata Maidan, Chandrasekharpur, Bhubaneswar, Odisha, India.
-                    Same ground that hosted Utkarsh Odisha: Make in Odisha
-                    Conclave 2025.
+                    Baramunda Ground, Odisha, India.
                   </p>
                 </div>
               </div>
@@ -188,10 +186,9 @@ export default function VenuePage() {
                 </h2>
 
                 <p className="mt-3 text-xs leading-relaxed text-slate-600 sm:text-sm">
-                  Janata Maidan is Odisha&apos;s most prominent exhibition
-                  arena, offering a fully covered, air-conditioned hall venue
-                  situated adjacent to major business hotels and commercial
-                  zones.
+                  Baramunda Ground is a prominent exhibition arena in
+                  Bhubaneswar, situated adjacent to major business hotels and
+                  commercial zones with easy access from across the city.
                 </p>
 
                 <div className="mt-6 space-y-3.5 border-t border-slate-100 pt-5">

@@ -112,8 +112,8 @@ export const event = {
   openingTime: "10:00",
   closingTime: "18:00",
 
-  venue: "Bhubaneswar, Odisha",
-venueName: "Bhubaneswar, Odisha",
+  venue: "Baramunda Ground , Bhubaneswar, Odisha",
+venueName: "Baramunda Ground , Bhubaneswar, Odisha",
 
   city: "Bhubaneswar",
   region: "Odisha",
@@ -140,7 +140,7 @@ venueName: "Bhubaneswar, Odisha",
   },
 
   description:
-    "PROPACK Odisha International Expo 2027 brings together packaging, printing, plastics, paper, processing and green energy industries from 25–28 February 2027 at Janata Maidan, Bhubaneswar.",
+    "PROPACK Odisha International Expo 2027 brings together packaging, printing, plastics, paper, processing and green energy industries from 25–28 February 2027 at Baramunda Ground , Bhubaneswar.",
 };
 
 /**

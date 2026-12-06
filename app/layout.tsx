@@ -107,7 +107,7 @@ export const metadata: Metadata = {
         width: 1200,
         height: 630,
         alt:
-          "PROPACK Odisha 2027 International Exhibition at Janata Maidan, Bhubaneswar, 25–28 February 2027",
+          "PROPACK Odisha 2027 International Exhibition at Baramunda Ground , Bhubaneswar, 25–28 February 2027",
       },
     ],
   },
