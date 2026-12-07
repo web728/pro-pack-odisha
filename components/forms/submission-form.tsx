@@ -177,8 +177,8 @@ export function SubmissionForm({ type }: { type: string }) {
               {result.ok && type === "brochure" && (
                 <div className="pt-2">
                   <a
-                    href="/downloads/PROPACK EXPO BROCHURE 2027.pdf"
-                    download="PROPACK EXPO BROCHURE 2027.pdf"
+                    href="/downloads/4th_Propack_Odisha_Expo_2027_Brochure.pdf"
+                    download="4TH PROPACK ODISHA EXPO BROCHURE 2027.pdf"
                     className="inline-flex items-center gap-2 rounded-xl bg-[#EB622F] px-5 py-2.5 text-xs font-bold !text-white shadow-md transition-all hover:bg-[#d55526]"
                   >
                     <Download size={15} className="!text-white" />
